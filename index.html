@@ -1113,6 +1113,89 @@
                             </div>
                         </div>
                     </section>
+
+                    <!-- English Power of Attorney (POA) Template Section -->
+                    <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                                    <span class="p-1.5 bg-indigo-100 text-indigo-700 rounded-lg text-sm">📝</span>
+                                    대리인 위임용 영문 위임장 표준 양식 (Power of Attorney)
+                                </h2>
+                                <p class="text-xs text-slate-500 mt-1">초기 예약(Booking) 및 본계약(SPA) 대리 진행 시 활용하며, <strong>대리인 개인 계좌 자금 수령 금지 조항</strong>이 포함되어 있습니다.</p>
+                            </div>
+                            <button onclick="copyTextById('poa-template-text', '영문 위임장(POA) 표준 양식이 복사되었습니다.')" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold rounded-xl transition flex items-center justify-center gap-1.5 shrink-0 shadow-sm">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path></svg>
+                                위임장 전문 복사하기
+                            </button>
+                        </div>
+
+                        <div class="p-4 bg-slate-900 text-slate-100 font-mono text-xs leading-relaxed rounded-xl overflow-x-auto max-h-80 overflow-y-auto border border-slate-700">
+<pre id="poa-template-text" class="whitespace-pre-wrap">POWER OF ATTORNEY (위임장)
+(For Condominium Reservation & Sale and Purchase Agreement Execution)
+
+Date: [작성일자, 예: December 9, 2026]
+
+1. PRINCIPAL (위임인 / 매수자 본인)
+- Full Name (as shown in Passport): [여권상 영문 성명, 예: HONG GILDONG]
+- Nationality: Republic of Korea (South Korean)
+- Date of Birth: [생년월일, 예: DD/MM/YYYY]
+- Passport No.: [여권번호, 예: M12345678]
+- Address in Korea: [한국 영문 거주지 주소]
+- Telephone / Email: [+82-10-XXXX-XXXX / email@example.com]
+
+2. ATTORNEY-IN-FACT (수임인 / 태국 현지 대리인)
+- Full Name (as shown in ID / Passport): [대리인 영문 성명]
+- Nationality: [대리인 국적, 예: Thai 또는 Republic of Korea]
+- Thai National ID No. / Passport No.: [대리인 태국 신분증 번호 또는 여권번호]
+- Address in Thailand: [대리인 태국 거주지 또는 소속 에이전시 주소]
+- Telephone / Email: [+66-XX-XXX-XXXX / agent@example.com]
+
+3. PROPERTY DETAILS (위임 대상 부동산 정보)
+- Project Name: [콘도 프로젝트 영문명]
+- Developer (Seller): [시행사 법인 영문명]
+- Unit Number / Floor / Building: ${savedUnit}
+- Approximate Area: [전용면적, 예: 35.00 SQ.M.]
+- Ownership Type: Foreign Quota (Freehold)
+
+4. SCOPE OF AUTHORITY (위임 권한 및 범위)
+I, the undersigned Principal, hereby appoint and authorize the above-named Attorney-in-Fact to act for me and on my behalf in the Kingdom of Thailand strictly limited to the following acts in connection with the purchase of the above-mentioned Condominium Unit:
+1. Reservation & Booking: To reserve the said Condominium Unit, complete and sign the Reservation Form (Booking Form), and receive official receipts, invoices, and project documents from the Developer.
+2. Sale and Purchase Agreement (SPA): To review, execute, and sign the Sale and Purchase Agreement (SPA), floor plans, specification lists, and related addenda on my behalf, and to receive the original executed contract documents for delivery to me.
+3. Liaison & Documentation: To liaise with the Developer, request a Bank Account Opening Recommendation Letter, and submit necessary copies of my identification documents as required for the purchase process.
+
+LIMITATION OF AUTHORITY (권한 제한 조항 - 중요):
+- This Power of Attorney DOES NOT authorize the Attorney-in-Fact to receive, hold, or handle any purchase funds (including booking fees, down payments, installments, or final payments) into their personal bank account. All payments shall be remitted directly by the Principal from the Principal's overseas bank account to the Developer's official corporate bank account.
+- This Power of Attorney DOES NOT authorize the Attorney-in-Fact to resell, transfer, mortgage, or encumber the said Condominium Unit to any third party.
+
+5. VALIDITY (유효기간)
+This Power of Attorney shall remain in full force and effect from the date of execution until [유효기간 만료일, 예: March 31, 2027] or until the completion of the execution of the Sale and Purchase Agreement (SPA), whichever occurs earlier, unless revoked earlier in writing by the Principal.
+
+6. SIGNATURES (서명란)
+IN WITNESS WHEREOF, the Principal has executed this Power of Attorney on the date first written above.
+
+PRINCIPAL (위임인 서명)
+Signature: ___________________________
+Name: [매수자 여권상 영문 성명]
+Passport No.: [여권번호]
+
+ATTORNEY-IN-FACT (수임인 수락 서명)
+Signature: ___________________________
+Name: [대리인 영문 성명]
+ID / Passport No.: [대리인 신분증/여권번호]
+
+WITNESSES (증인 2인 서명 - 태국 서류 관행상 권장)
+1. Witness 1 Signature: ___________________________ / Name: [증인 1 영문 성명]
+2. Witness 2 Signature: ___________________________ / Name: [증인 2 영문 성명]</pre>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-amber-50/80 border border-amber-200/80 text-xs sm:text-sm text-amber-950 space-y-1.5">
+                            <div class="font-bold text-amber-900">⚠️ 위임장 활용 시 3가지 실무 필수 포인트</div>
+                            <p>• <strong>첨부 서류 필수:</strong> 위임장 단독으로 효력이 인정되지 않으며, 반드시 <strong>매수자 본인의 여권 인적사항면 사본(여백에 여권과 동일한 자필 서명 기재)</strong>과 <strong>대리인의 태국 신분증(또는 여권) 사본(자필 서명 기재)</strong>을 함께 첨부해야 합니다.</p>
+                            <p>• <strong>단계별 효력 차이:</strong> 위 영문 위임장은 초기 예약(Booking) 및 본계약(SPA) 단계용입니다. 추후 완공 후 <strong>관할 토지국(Land Department)에서 소유권 이전 등기</strong>를 위임할 때는 <strong>태국 토지국 공식 양식(Tor.Dor.21 / ท.ด.21)</strong>을 사용해 한국에서 <strong>[공증 → 외교부 영사확인 → 주한 태국대사관 영사인증]</strong>을 거쳐야 합니다.</p>
+                            <p>• <strong>자금 수령 금지 조항 유지:</strong> 양식 4번의 <em>"대리인 개인 계좌로 분양 대금을 수령할 권한이 없다"</em>는 조항은 반드시 유지하셔야 FET(외환송금증명서) 발급 누락 및 사고를 예방할 수 있습니다.</p>
+                        </div>
+                    </section>
                 `;
             }
 
